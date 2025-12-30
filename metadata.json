@@ -1,0 +1,8 @@
+{
+  "name": "Copy of Sign Bridge - AI Sign Language Platform",
+  "description": "A cutting-edge, interactive sign language learning platform featuring 3D motion UI, AI-powered gesture recognition, and an immersive learning curriculum.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
